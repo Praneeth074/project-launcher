@@ -1,6 +1,6 @@
 {
   "name": "project-launcher",
-  "displayName": "Project Launcher",
+  "displayName": "Project Launcher pro",
   "description": "Save multi-folder projects (up to 10 paths per project) and launch each folder in its own VS Code window from a sidebar home view.",
   "version": "0.2.0",
   "publisher": "SPRInteractive",
@@ -8,7 +8,22 @@
   "icon": "media/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_GITHUB_USER/project-launcher.git"
+    "url": "https://github.com/Praneeth074/project-launcher.git"
+  },
+  "homepage": "https://github.com/Praneeth074/project-launcher#readme",
+  "bugs": {
+    "url": "https://github.com/Praneeth074/project-launcher/issues"
+  },
+  "keywords": [
+    "project launcher",
+    "workspace",
+    "multi-folder",
+    "startup",
+    "terminal"
+  ],
+  "galleryBanner": {
+    "color": "#16202e",
+    "theme": "dark"
   },
   "engines": {
     "vscode": "^1.90.0"
