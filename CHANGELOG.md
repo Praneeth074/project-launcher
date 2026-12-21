@@ -1,0 +1,4 @@
+# Changelog
+
+## [0.1.0] - 2026-12-21
+- Initial release with Projects sidebar webview, up to 10 folders per project, and separate window launching.
